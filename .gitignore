@@ -1,0 +1,15 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.ovpn
+
+# Local data and backups
+pihole-backups/
+tailscale-state*
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
